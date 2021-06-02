@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+[[ブログ作成環境の構築方法|ブログ作成環境の構築方法]]
